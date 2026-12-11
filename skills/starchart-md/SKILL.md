@@ -1,6 +1,6 @@
 ---
 name: starchart-md
-description: Make a print-ready map of the night sky for a date, a time and a place, as one HTML file the user prints or saves as PDF. Use when the user wants a star map, a star chart, a night-sky poster, "the sky on the night we met", a birth, wedding or anniversary sky, or asks what was above a place on a given night. Papers: A4, A3, US Letter, 50x70 cm and a 30 cm square.
+description: Make a print-ready map of the night sky for a date, a time and a place, as one HTML file the user prints or saves as PDF. Use when the user wants a star map, a star chart, a night-sky poster, "the sky on the night we met", a birth, wedding or anniversary sky, or asks what was above a place on a given night. Prints on A4, A3, US Letter, 50x70 cm and a 30 cm square.
 license: MIT
 metadata:
   author: isatimur
