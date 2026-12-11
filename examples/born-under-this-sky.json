@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "Noor Amari",
+  "dedication": "Born under this sky",
+  "date": "2024-01-14",
+  "time": "21:05",
+  "timezone": "Europe/London",
+  "place": { "name": "Harrowmere, England", "lat": 54.6, "lon": -2.9 },
+  "graticule": "none",
+  "theme": "gallery",
+  "paper": "square",
+  "lang": "en-GB"
+}

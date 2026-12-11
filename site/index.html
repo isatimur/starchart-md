@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starchart · Give your agent a date and a place, get a printable map of the night sky.</title>
+<meta name="description" content="Give your agent a date and a place, get a printable map of the night sky. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/starchart-md/">
+<meta name="theme-color" content="#eddcc0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Starchart">
+<meta property="og:description" content="Give your agent a date and a place, get a printable map of the night sky.">
+<meta property="og:url" content="https://isatimur.github.io/starchart-md/">
+<meta property="og:image" content="https://isatimur.github.io/starchart-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Starchart: Give your agent a date and a place, get a printable map of the night sky.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top on-wall">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Starchart home">Starchart</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a class="nav-gold" href="https://github.com/isatimur/starchart-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"><path fill="currentColor" d="M0 -48 L5 -8 L44 0 L5 8 L0 48 L-5 8 L-44 0 L-5 -8 Z M0 -22 L2 -2 L22 0 L2 2 L0 22 L-2 2 L-22 0 L-2 -2 Z" fill-rule="evenodd"/></svg>
+        <h1>The sky on the night it happened.</h1>
+        <p class="kicker">Open-source agent skill<br>Zero-dependency CLI</p>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lede">Give your agent a date and a place, get a printable map of the night sky.</p>
+        <div class="cmd"><code><span class="dollar">$</span>npx github:isatimur/starchart-md</code><button type="button" aria-label="Copy the command" data-copy="npx github:isatimur/starchart-md"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div>
+        <div class="cta">
+          <a class="btn btn-line" href="https://github.com/isatimur/starchart-md"><svg viewBox="0 0 16 16" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.11 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.91.08 2.11.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>View on GitHub</a>
+          <a class="btn btn-gold" href="#install">Make a star map</a>
+        </div>
+        <p class="hero-note">MIT licence. Nothing to install but Node 20.</p>
+      </div>
+      <div class="hero-art">
+        <a class="poster" href="examples/night-we-met-letter.html"><img src="shots/hero.jpg" width="1280" height="1658" alt="A printed star chart in the observatory theme: a navy disc of stars and constellation lines on cream paper, titled The night we met, with the date, the place and its coordinates beneath"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts-band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">A real sky, not a pattern</h2>
+      <p class="section-lede">The engine computes where every star stood above your place at your minute. Then it draws the chart.</p>
+      <ul class="facts">
+        <li><b>The real catalogue.</b> 2,887 stars from the Yale Bright Star Catalogue, down to magnitude 5.5: the stars you can see by eye.</li>
+        <li><b>Right for the date.</b> Local sidereal time, precession to the date, and altitude and azimuth for your latitude and longitude.</li>
+        <li><b>A true projection.</b> Stereographic: the zenith at the centre, the horizon as the rim, north up, east on the left, as the sky looks from below.</li>
+        <li><b>54 constellations.</b> Lines and names, placed so that no name covers a line, a bright star or another name.</li>
+        <li><b>Ready to print.</b> A3, A4, US Letter, 50 x 70 cm and a 30 cm square. One HTML file, vector sharp at any size.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <blockquote class="ask">“Make a star map of the night we met: 21 June 2019, half past ten, Vila Serena in Portugal. A4, something classic.”</blockquote>
+      <ol class="steps">
+        <li><h3>Tell your agent the moment</h3><p>A date, a time and a place. The agent finds the coordinates and the time zone, and asks only for what is missing.</p></li>
+        <li><h3>Pick a look</h3><p>The agent renders your sky in three themes side by side. You choose one, and a paper size.</p></li>
+        <li><h3>Print it</h3><p>You get one HTML file. Open it and print, or save it as a PDF for a print shop.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">The same sky, five ways. Every image here is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/night-we-met-observatory.html"><img src="shots/observatory.jpg" width="720" height="1020" loading="lazy" alt="Observatory theme: a navy sky on cream paper inside a gold hairline, with spaced serif capitals"></a>
+          <figcaption><b>observatory</b> Navy sky on cream, one gold hairline.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/night-we-met-midnight.html"><img src="shots/midnight.jpg" width="720" height="1020" loading="lazy" alt="Midnight theme: a full dark sheet with a thin sans title, ice-blue lines and one row of facts at the foot"></a>
+          <figcaption><b>midnight</b> A full dark sheet, thin modern type.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/night-we-met-blueprint.html"><img src="shots/blueprint.jpg" width="720" height="1020" loading="lazy" alt="Blueprint theme: white lines on Prussian blue graph paper, monospace type and a title block"></a>
+          <figcaption><b>blueprint</b> White line on blue, a title block.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/night-we-met-almanac.html"><img src="shots/almanac.jpg" width="720" height="1020" loading="lazy" alt="Almanac theme: ink stars on parchment inside a double rule, old Fell type and red constellation names"></a>
+          <figcaption><b>almanac</b> Ink stars on parchment, old type.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/night-we-met-gallery.html"><img src="shots/gallery.jpg" width="720" height="1020" loading="lazy" alt="Gallery theme: a black disc of stars on a white sheet with an italic title beneath"></a>
+          <figcaption><b>gallery</b> A black disc on white, italic title.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/starchart-md
+/plugin install starchart-md@starchart-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/starchart-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/starchart-md render chart.json --out chart.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. The chart shows stars and constellations; it leaves out the Moon and the planets.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six charts from the <a href="https://github.com/isatimur/starchart-md/tree/main/examples">examples folder</a>. The people and the places are invented; the skies are real.</p>
+      <div class="examples">
+        <figure>
+          <a href="examples/night-we-met.html"><img src="shots/example-night-we-met.jpg" width="720" height="1020" loading="lazy" alt="The night we met: an observatory chart on A4 for a June evening in Portugal"></a>
+          <figcaption><b>The night we met</b> A4, observatory, altitude grid.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/born-under-this-sky.html"><img src="shots/example-born-under-this-sky.jpg" width="720" height="722" loading="lazy" alt="Born under this sky: a square gallery chart with Orion in the south on a January night in England"></a>
+          <figcaption><b>Born under this sky</b> 30 cm square, gallery, no grid.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/southern-wedding.html"><img src="shots/example-southern-wedding.jpg" width="720" height="1010" loading="lazy" alt="Tess and Arlo: a midnight chart at 50 by 70 centimetres with the Southern Cross and named stars"></a>
+          <figcaption><b>A southern wedding</b> 50 x 70 cm, midnight, star names.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/club-first-light.html"><img src="shots/example-club-first-light.jpg" width="720" height="934" loading="lazy" alt="Winter sky survey: a blueprint chart on US Letter with the RA and Dec grid and the ecliptic"></a>
+          <figcaption><b>Club first light</b> US Letter, blueprint, RA/Dec grid.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/golden-anniversary.html"><img src="shots/example-golden-anniversary.jpg" width="720" height="1020" loading="lazy" alt="Fifty years: an almanac chart on A3 for an August night in 1975"></a>
+          <figcaption><b>Golden anniversary</b> A3, almanac, a sky from 1975.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/desert-night-ar.html"><img src="shots/example-desert-night-ar.jpg" width="720" height="1020" loading="lazy" alt="An Arabic chart in the observatory theme, with the title and caption set right to left"></a>
+          <figcaption><b>Arabic, right to left</b> A4, observatory.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">starchart-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/starchart-md">Source on GitHub</a>. Star data: Yale Bright Star Catalogue, public domain.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText(b.dataset.copy);b.style.color='#f0c463';setTimeout(function(){b.style.color=''},900)})})</script>
+</body>
+</html>

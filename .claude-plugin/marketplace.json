@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "starchart-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent a date and a place, get a printable map of the night sky. Install via /plugin marketplace add isatimur/starchart-md or npx skills add isatimur/starchart-md.",
+  "plugins": [
+    {
+      "name": "starchart-md",
+      "source": "./",
+      "description": "starchart-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/starchart-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

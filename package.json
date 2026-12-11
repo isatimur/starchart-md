@@ -1,0 +1,58 @@
+{
+  "name": "starchart-md",
+  "version": "0.1.0",
+  "description": "Give your agent a date and a place, get a printable map of the night sky. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "starchart-md": "cli/starchart-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "skill-kit check",
+    "print-check": "skill-kit print-check",
+    "site": "node scripts/build-site.mjs",
+    "og": "skill-kit og",
+    "shots": "skill-kit shots"
+  },
+  "devDependencies": {
+    "skill-kit": "github:isatimur/skill-kit#v1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "star-chart",
+    "star-map",
+    "night-sky",
+    "astronomy",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/starchart-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/starchart-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/starchart-md/issues"
+  },
+  "license": "MIT",
+  "skill-kit": {
+    "iconBg": "#0c1428"
+  }
+}

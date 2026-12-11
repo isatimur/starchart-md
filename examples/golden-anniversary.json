@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "Fifty years",
+  "dedication": "For Ines and Tomasz, with all our love",
+  "date": "1975-08-09",
+  "time": "23:00",
+  "timezone": "Europe/Warsaw",
+  "place": { "name": "Lipowa Dolina, Poland", "lat": 50.1, "lon": 19.9 },
+  "dateLabel": "The ninth of August, 1975",
+  "graticule": "altaz",
+  "theme": "almanac",
+  "paper": "a3",
+  "lang": "en"
+}

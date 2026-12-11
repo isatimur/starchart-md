@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "Tess & Arlo",
+  "dedication": "Married beneath the Southern Cross",
+  "date": "2023-11-04",
+  "time": "21:30",
+  "timezone": "Pacific/Auckland",
+  "place": { "name": "Kowhai Bay, Aotearoa", "lat": -41.2, "lon": 174.9 },
+  "graticule": "altaz",
+  "starNames": true,
+  "theme": "midnight",
+  "paper": "50x70",
+  "lang": "en-NZ"
+}

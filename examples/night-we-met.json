@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "The night we met",
+  "dedication": "Under these stars, Mara and Elio began",
+  "date": "2019-06-21",
+  "time": "22:30",
+  "timezone": "Europe/Lisbon",
+  "place": { "name": "Vila Serena, Portugal", "lat": 41.55, "lon": -8.42 },
+  "graticule": "altaz",
+  "theme": "observatory",
+  "paper": "a4",
+  "lang": "en"
+}

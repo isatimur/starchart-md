@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Starchart",
+      "description": "Give your agent a date and a place, get a printable map of the night sky.",
+      "skills": ["starchart-md"]
+    }
+  ]
+}

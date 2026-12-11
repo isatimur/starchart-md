@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "ليلة لقائنا",
+  "dedication": "تحت هذه النجوم بدأت حكايتنا",
+  "date": "2020-03-12",
+  "time": "21:30",
+  "timezone": "+03:00",
+  "place": { "name": "واحة النخيل", "lat": 24.5, "lon": 46.6 },
+  "graticule": "altaz",
+  "theme": "observatory",
+  "paper": "a4",
+  "lang": "ar"
+}

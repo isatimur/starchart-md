@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/starchart-md/main/schema/starchart-md.schema.json",
+  "title": "Winter sky survey",
+  "dedication": "Ridgeline Astronomy Club, first light of the new telescope",
+  "date": "2025-01-18",
+  "time": "20:00",
+  "timezone": "America/Denver",
+  "place": { "name": "Cedar Mesa Field, Colorado", "lat": 39.2, "lon": -106.3 },
+  "graticule": "equatorial",
+  "starNames": true,
+  "theme": "blueprint",
+  "paper": "letter",
+  "lang": "en-US"
+}
